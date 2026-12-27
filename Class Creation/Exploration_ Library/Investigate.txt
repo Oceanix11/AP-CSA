@@ -1,0 +1,17 @@
+1. What line of code changes the book1 attribute 
+checkedOut from false to true?
+
+
+2. Why can the checkOutBook method in the Library class
+modify the checkedOut attribute of book1, even though the
+variable is declared in a different class (LibraryRunner)
+
+
+3. Look at the sameBooks method in the Book class. 
+How does this method access the title and author attributes 
+of the otherBook object that is passed into the method? Why
+is this allowed?
+
+
+4. How is this different than how the checkOutBook method accesses 
+the checkedOut attribute of book that is passed into the method?

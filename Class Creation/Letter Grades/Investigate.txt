@@ -1,0 +1,21 @@
+1-5. See Assignment description for instructions.
+
+6. What problems might occur if the instance 
+variables were declared as public instead of 
+private? How do the correct variable and method
+modifiers help prevent such issues?
+
+
+
+
+
+7. What is the reason for making the updateLetterGrade
+method private?
+
+
+ 
+
+
+8. How do the privacy modifiers for the methods
+getScore, getLetterGrade, and retakeExam demonstrate
+best encapsulation practices?

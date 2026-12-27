@@ -1,0 +1,7 @@
+1. Summarize the types of bugs you encountered 
+while debugging this program.
+
+
+
+2. What are 2 key takeaways related to variable scope 
+that you should keep in mind when writing a program?

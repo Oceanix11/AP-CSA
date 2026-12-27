@@ -1,0 +1,42 @@
+1. There are multiple student objects created in 
+the `EnrollmentRunner` class. How do you know which
+object all of the `this`'s refer to in the `Student`
+class?
+
+
+
+
+2. The `this` keyword is used in a variety of 
+different places in the `Student` class. For the
+occurrences on the following line numbers, identify
+if the presence of the keyword is required or not
+for the program to run properly. Then provide a 
+brief justification why. 
+
+Lines 8: [Required or Optional] 
+Why: 
+
+Line 9: [Required or Optional] 
+Why: 
+
+Line 15: [Required or Optional] 
+Why: 
+
+Line 16: [Required or Optional] 
+Why: 
+
+Line 21: [Required or Optional] 
+Why: 
+
+Line 26: [Required or Optional] 
+Why: 
+
+
+3. The code on line 16 in the `Student` class has
+three parts: `es`, `processEnrollment`, and `this`.
+Describe what each refers to.
+
+
+
+5. What is the output when you call your new 
+`printThis` method (printing the `this` keyword)? Why?

@@ -1,0 +1,9 @@
+1. Abstraction:
+I focused only on the data the program needs to function. For example, `Book` tracks `title`, `author`, and `isAvailable`, while ignoring physical details like cover style or page thickness.
+2. Benefits & Challenges:
+
+Benefits: Gives a clear blueprint, catches logic errors early, and makes coding faster.
+Challenges: Hard to predict every edge case before coding, and easy to spend too much time over-planning.
+
+3. Connecting Lines:
+They show relationships and interactions between classe like a `Loan` linking a `Member` to a `Book`. They explain how objects pass data to each other across the system.

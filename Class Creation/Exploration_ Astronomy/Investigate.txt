@@ -1,0 +1,28 @@
+1. What factors contribute to the current
+printed output for myStar? Explain what is
+happening with the constructor and attribute
+values.
+
+
+
+
+2. What happens if you replace the current star creation
+code on line 6 in the `SpaceRunner` class with the following:
+`Star myStar = new Star("Betelgeuse", 70000);`. Why does 
+this happen?
+
+
+
+
+3. How could relying solely on the default Java
+constructor limit your ability to control the data
+in the Star class? How could adding a constructor
+change that?
+
+
+
+
+4. The Comet class contains two defined constructors,
+called overloaded constructors. What is the purpose
+of having more than one constructor in a class? What
+flexibility does it provide?

@@ -1,0 +1,21 @@
+Cash App Double Charge Glitch
+
+1. 
+The transaction processing software malfunctioned, causing duplicate payments to execute for a single purchase or transfer.
+2. 
+Users had money deducted twice, leading to overdrawn accounts, negative balances, and locked funds.
+3. 
+Cash App faced severe customer complaints, a temporary loss of user trust, and spent extensive operational resources issuing mass refunds.
+4. 
+Implementing strict checks and testing.
+
+---
+Chase Check Glitch
+1. 
+The ATM deposit verification logic immediately made full check funds available for withdrawal before verifying if the check was valid or cleared.
+2. 
+Users who exploited it faced negative balances equal to the fake checks, frozen accounts, ruined credit scores, and legal action or criminal charges for check fraud.
+3. 
+Chase suffered shortterm financial losses, increased operational workload, and spent resources filing lawsuits and recovering funds.
+4. 
+Enforcing validation checks before releasing funds.

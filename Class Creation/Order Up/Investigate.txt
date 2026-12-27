@@ -1,0 +1,8 @@
+1. Which of the required variables were immediately
+accessible in the `printOrderDetails` method? 
+
+
+
+2. Which of the required variables were NOT accessible
+in the `printOrderDetails` method? Why not? What did 
+you need to do to access and print their values?

@@ -1,0 +1,75 @@
+1. Problem: Build a library management system to track books, registered members, and borrowing/returning across multiple library branches.
+2. Key objects: LibraryBranch, Book, Member, Loan
+3. Build out each class:
+
+Object #1 Class Name: LibraryBranch
+
+Attributes:
+
+* branchID: int
+* branchName: String
+* address: String
+* books: Collection of Book
+
+Methods:
+
+* addBook(book: Book): void
+* removeBook(book: Book): void
+* getAvailableBooks(): Collection of Book
+
+===================================
+Object #2 Class Name: Book
+
+Attributes:
+
+* isbn: String
+* title: String
+* author: String
+* isAvailable: boolean
+
+Methods:
+
+* getTitle(): String
+* checkAvailability(): boolean
+* setAvailability(status: boolean): void
+
+===================================
+Object #3 Class Name: Member
+
+Attributes:
+
+* memberID: int
+* name: String
+* email: String
+* activeLoans: Collection of Loan
+
+Methods:
+
+* borrowBook(book: Book): Loan
+* returnBook(loan: Loan): void
+* getActiveLoans(): Collection of Loan
+
+===================================
+Object #4 Class Name: Loan
+
+Attributes:
+
+* loanID: int
+* borrowedBook: Book
+* borrower: Member
+* dueDate: String
+
+Methods:
+
+* markAsReturned(): void
+* calculateOverdueFee(): double
+
+===================================
+
+4. Class Diagram Instructions:
+Draw 4 boxes (one for each class) with the class name at the top, attributes in the middle, and methods at the bottom. Draw connecting lines between:
+
+* LibraryBranch and Book (Branch holds Books)
+* Member and Loan (Member has Loans)
+* Loan and Book (Loan tracks a Book)
+* Loan and Member (Loan connects to a Member)

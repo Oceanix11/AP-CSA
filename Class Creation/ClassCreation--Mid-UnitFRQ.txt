@@ -1,0 +1,22 @@
+public class UserAccount{
+    private String username;
+    private String email;
+    private int birthYear;
+    public UserAccount(String username,String email,int birthYear){
+        this.username=username;
+        this.email=email;
+        this.birthYear=birthYear;
+    }
+    public UserAccount(){
+        this("none","none",2000);
+    }
+    public String getUsername(){
+        return username;
+    }
+    public String getEmail(){
+        return email;
+    }
+    public int getAge(int currentYear){
+        return currentYear-birthYear;
+    }
+}

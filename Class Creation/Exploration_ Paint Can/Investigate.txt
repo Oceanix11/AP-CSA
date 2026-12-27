@@ -1,0 +1,22 @@
+1. In the `PaintCan` class, there is one accessor method. 
+What is it and how do you know it is a accessor method?
+
+
+2. In the `PaintCan` class, there are two methods that act as mutator methods. 
+Identify one mutator method and explain how you know it is a mutator method.
+
+
+3. In the `PaintCan` class, look at the `canPaint` method. 
+What can you tell about the method just by looking at the method signature?
+
+
+4. In the `PaintCan` class, look at the `usePaint` method. 
+What can you tell about the method just by looking at the method signature? 
+
+
+5. Look at the `PaintRunner` class. On line 13, explain what happens 
+step by step when the condition `can.canPaint(amountNeeded)` is executed.
+
+
+6. Look at the `PaintRunner` class. On line 15, explain what happens 
+step by step when the `usePaint` method is called.

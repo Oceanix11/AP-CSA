@@ -1,0 +1,19 @@
+1. Why is `totalPlayers` a class variable instead of an instance variable? 
+
+
+
+2. Which methods are class methods? Why does it make sense for these methods 
+to be class methods instead of instance methods?
+
+
+
+3. What do you think would happen if you changed `levelUp` to a class method? 
+
+
+
+4. How does the `findTopPlayer` method determine the highest-ranking player? 
+
+
+
+5. How does the `findTopPlayer` method access the instance 
+variables of `Player` objects?
