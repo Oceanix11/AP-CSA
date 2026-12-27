@@ -1,0 +1,10 @@
+1. How many times does the outer loop repeat when the program runs?
+
+
+
+2. How many times does the print statement in the inner loop execute
+when the program runs?
+
+
+
+3. What happens if you comment out line 20?

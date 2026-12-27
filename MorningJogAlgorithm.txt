@@ -1,0 +1,30 @@
+Record your answers to the questions below.
+
+1. Selection:
+a. Where do you see decisions being made in this algorithm?
+Decisions of the statements are made in the if statements.
+
+b. How does the algorithm handle different weather conditions or the park's 
+availability?
+The algorithm has different options for different weather conditions
+
+
+2. Repetition:
+a. What part of the algorithm repeats?
+It repeats the jog for 5 minutes and 1 minute breaks
+
+b. How does the repetition ensure the jog is completed?
+
+The jog finishes which results in a stretch
+
+
+3.Algorithm Behavior:
+a. If the weather is sunny and the park is closed, what actions will the 
+algorithm take?
+The alogrithm will wear sunglasses and jog around the neighborhood
+
+b. If you want to add a condition like, "If it's snowing, skip the jog", where 
+in the algorithm would it go, and how would you need to update the rest of the 
+algorithm as a result?
+
+It would probably in the check the weather section and it would need to skip the rest of the algorithm as a result

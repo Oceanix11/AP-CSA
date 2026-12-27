@@ -1,0 +1,14 @@
+Everyday Task:Making lunch
+
+------------------------------------------------
+Create an algorithm for your task:
+1.Get a plate and a lunch container.
+2.Take two slices of bread.
+3. Put a filling, such as cheese and turkey, between the slices of bread.
+4. Cut the sandwich in half.
+5.Put the sandwich into the lunch container.
+6.Get a piece of fruit.
+7.Put the fruit into the lunch container.
+8.Add a snack, such as crackers or chips.
+9.Close the lunch container.
+10.Put the lunch container into your backpack.

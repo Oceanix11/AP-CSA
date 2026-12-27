@@ -1,0 +1,13 @@
+Daily Life Algorithm
+Task: Going to school
+
+Write your algorithm
+Step 1:Check the time
+    if the time isnt at least 7:40 then get more sleep
+    else check if school is open
+Step 2:Check if school is open
+    if school is open then eat breakfast
+    else get more sleep
+Step 3: Eat breakfast
+    repeat eating breakfast until: no more food to eat
+...

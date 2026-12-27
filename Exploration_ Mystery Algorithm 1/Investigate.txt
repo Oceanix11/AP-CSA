@@ -1,0 +1,10 @@
+1. How many times does the loop iterate? What `String` method does the loop use to determine the number of iterations?
+
+
+2. Inside of the loop, which line of code isolates each character of the string? What method does this line use?
+
+
+3. What is the selection statement on line 22 checking for? 
+
+
+4. What happens if the selection statement is true?

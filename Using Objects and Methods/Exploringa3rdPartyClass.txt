@@ -1,0 +1,25 @@
+1. Instant Creation:
+   - Question: Find a method that returns the current moment in time according to the system clock.
+   - Method Name: 
+   - Description: 
+
+2. Manipulating Time:
+   - Question: Which method would you use to add a specific number of milliseconds to an Instant and return a new Instant?
+   - Method Name: 
+   - Description: 
+
+3. Retrieving Time:
+   - Question: How do you get the number of milliseconds from the Java epoch (1970-01-01T00:00:00Z) that this Instant represents?
+   - Method Name: 
+   - Description: 
+
+4. Immutable Instant to Mutable Conversion:
+   - Question: Identify a method that can convert an Instant to a mutable builder form.
+   - Method Name: 
+   - Description: 
+
+5. From Timestamp:
+   - Question: How can you create an Instant from a timestamp string, such as "2023-09-14T10:15:30.00Z"?
+   - Method Name: 
+   - Description: 
+ 

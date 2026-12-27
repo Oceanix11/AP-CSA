@@ -1,0 +1,55 @@
+public class Account 
+{
+    private String name;
+    private double balance;
+
+    /**
+     * Creates an account with a user's name and
+     * starting balance.
+     */
+    public Account(String userName, double accountBalance) 
+    {
+        name = userName;
+		balance = accountBalance;
+    }
+    
+    /**
+     * Creates an account with just the user's name
+     * and sets the account balance to a default value
+     * of 0.0
+     */
+    public Account(String userName) 
+    {
+        name = userName;
+		balance = 0.0;
+    }
+    
+    /**
+     * Adds the specified amount to the account balance.
+     */
+    public void deposit(double amount) 
+    {
+        balance += amount;
+    }
+    
+    /**
+     * Removes the specified amount from the account balance.
+     */
+    public void withdraw(double amount) 
+    {
+        balance -= amount;
+    }
+}
+
+=============================================================
+
+public class AccountRunner
+{
+    public static void main(String[] args)
+    {
+        Account account1 = new Account("Arnav", 1000.0);
+		Account account2 = new Account("Kamath");
+		account1.deposit(500.0)
+		account
+    }
+}

@@ -1,0 +1,23 @@
+1. What do you think this algorithm does?
+This algorithm tries to see if thge user can correctly guess a secret number
+
+2. How does the algorithm use selection to decide what to do next?
+The algorithm uses selection to see whether the user's input was equal to the secret number or not
+
+3. Where does repetition occur, and what condition causes it to stop?
+Repetition is the while loop which lets the user keeps guessing until they guess correctly
+
+4. What role does sequencing play in this algorithm? Why is the order of the 
+steps important?
+Sequencing makes sure everything is in the correct order
+
+5. Predict the output of the algorithm if the user first enters a 5, and then 
+a 7.
+
+Wrong guess. Try again
+Correct! You guessed the number
+
+
+6. What would happen if the user never guesses the correct number?
+
+The user would keep getting asked to guess again

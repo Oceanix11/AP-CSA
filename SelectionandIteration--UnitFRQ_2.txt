@@ -1,0 +1,60 @@
+public class CellConnection
+{
+    /**
+     * The signal strength and frequency of the connection, along
+     * with the status of the connection. Initialized in the
+     * constuctor to minimum values and false connection.
+     */
+    private int strength;
+    private int frequency;
+    private boolean connected;
+
+    /** 
+     * Finds a new available signal. 
+     * Updates frequency and strength.
+     */
+    private void getAvailableSignal()
+    {
+        frequency = (int)(Math.random() * 51) + 600;
+		strength  = (int)(Math.random() * 6)+5;
+    }
+
+    /**
+     * Determines if the current signal is good for a connection.
+     * Signal strength must be greater than minStrength and frequency
+     * must be a multiple of 3.
+     */
+    private boolean goodConnection(int minStrength)
+    {
+        if (strength > minStrength && frequency % 3 == 0){
+			return true;
+		}
+		return false;
+    }
+
+    /**
+     * Attempts to connect to a tower by repeatedly adjusting
+     * frequency and strength until a good connection is made. If
+     * connection is made, connected is set to true and strength 
+     * is returned, otherwise -1 is returned if greater than 10 attempts
+     * to connect.
+     */
+    public int attemptToConnect(int minStrength)
+    {
+		int i = 0;
+		while(!goodConnection(minStrength)){
+			getAvailableSignal();
+			i++;
+			if (i>=10){
+				return -1;
+			}
+		}
+		connected = true;
+		return strength;
+		
+			
+    }
+
+    // There may be instance variables, constructors, and methods
+    // that are not shown
+}

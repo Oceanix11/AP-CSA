@@ -1,0 +1,14 @@
+1. What is the outer loop responsible for? 
+
+
+2. What is the inner loop responsible for? 
+
+
+3. When `i` is 2, how many times does the inner loop repeat?
+
+
+4. How would the output change if `System.out.print("*")` 
+was replaced with `System.out.print(i)`?
+
+
+5. When does the print statement on line 16 run?

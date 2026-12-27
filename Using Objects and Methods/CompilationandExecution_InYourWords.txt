@@ -1,0 +1,8 @@
+Which option are you choosing, #1 or #2? 
+1
+Answer the questions for your option here:
+Writing and running the code is like building a lego set
+
+1. Writing the code is like following the instructions and putting the pieces together
+2. Compiling the code is double checking that all the pieces are on correctly and if you followed the instructions. If something is wrong you need to fix it and then check again
+3. Running the code is like seeing the finished lego creation and putting it on display for everyone to see. If everything goes to plan the code looks exactly how it is supposed to be.
